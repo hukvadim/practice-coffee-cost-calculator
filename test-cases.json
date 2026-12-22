@@ -1,0 +1,41 @@
+{
+  "reference_costs_uah": {
+    "D01": "18.61",
+    "D04": "29.84"
+  },
+  "milk_change": {
+    "from": 42,
+    "to": 50,
+    "expected_D04_increase": 2,
+    "expected_changed_drinks": 7,
+    "D01_unchanged": true
+  },
+  "margin_boundary": {
+    "cost": 40,
+    "price": 100,
+    "expected_percent": 60,
+    "red": false
+  },
+  "target_rounding": {
+    "cost": 30,
+    "target_margin": 0.7,
+    "expected_price": 100
+  },
+  "invalid": [
+    {
+      "ingredient_id": "I99",
+      "unit": "g",
+      "quantity": 10
+    },
+    {
+      "ingredient_id": "I02",
+      "unit": "g",
+      "quantity": 100
+    },
+    {
+      "ingredient_id": "I01",
+      "unit": "g",
+      "quantity": 0
+    }
+  ]
+}
